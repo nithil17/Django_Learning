@@ -1,0 +1,14 @@
+# Virtual environments
+venv/
+myworld/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Django
+*.sqlite3
+
+# Environment variables
+.env
